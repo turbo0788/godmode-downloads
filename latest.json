@@ -1,0 +1,8 @@
+{
+ "file": "GodmodeSetup.exe",
+ "notes": "Cozy Keep: 41 cheats, all tested (adds Big Honesty Box Stacks, Longer Days, Shorter Nights, No Junk When Fishing, No Fall Damage, 5x Reputation Gain, Fast Order Board Levels, +1 Mining Tier). Unreal trainers now find your character again when the game rebuilds it (new day, sleeping). Updates now leave trainers you're testing alone.",
+ "sha256": "cc14c27e0b5f2a0a2f8871567e9265145635f1af95001b65a51681d091db8c69",
+ "sig": "4s8f9TD6H4hNBF7nbPX0KRAPTL0MSunmP5vAljxewO2vasxeugk4suYrtmYonFGl1M0ikq2esTaIaNd4eqCJAA==",
+ "size": 10660610,
+ "version": "1.18.85"
+}
